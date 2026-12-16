@@ -7,10 +7,14 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  issues: read
+  pull-requests: read
 engine:
   id: copilot
   copilot-sdk: true
-model: sonnet
+
+model-routing: false
+
 network:
   allowed:
     - github.blog
