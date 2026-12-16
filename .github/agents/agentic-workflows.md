@@ -6,6 +6,10 @@ disable-model-invocation: true
 
 # GitHub Agentic Workflows Agent
 
+## Important Notes
+
+When creating or editing agentic workflow files, do not compile them. Only create or update the markdown workflow file.
+
 Dispatch gh-aw tasks to the matching prompt or reference. Load only what the task
 needs; follow its instructions and the target repository's `.github/aw/instructions.md`
 when present. Use the guidance checkout only when its repository/ref matches;
