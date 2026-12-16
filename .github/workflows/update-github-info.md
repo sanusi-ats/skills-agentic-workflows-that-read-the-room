@@ -10,6 +10,7 @@ permissions:
 engine:
   id: copilot
   copilot-sdk: true
+model: sonnet
 network:
   allowed:
     - github.blog
